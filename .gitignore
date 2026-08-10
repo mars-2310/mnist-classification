@@ -1,0 +1,6 @@
+/.venv
+/env1
+/mnist-cnn-v1.keras
+/mnist-cnn-v2.keras
+/mnist-cnn-v3.keras
+/mnist-cnn-v4.ipynb
